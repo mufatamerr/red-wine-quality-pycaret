@@ -3,7 +3,7 @@
 **Author:** Mustafa Tamer
 **Course:** AI – Final Research Project (Project 0), Sheridan College
 
-**Video presentation:** [PASTE YOUR LOOM OR YOUTUBE LINK HERE]
+**Video presentation:** https://www.loom.com/share/aef38699dcdb459db58e09591ac5fe1b)
 
 ## Abstract
 
